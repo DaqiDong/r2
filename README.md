@@ -16,8 +16,6 @@ Hodgson, K., Darling, M., Freeman, D., & Serpell, J. (2021). Pets' impact on hum
 
 Kugele, S. C. (2023). Embodied, Simulation-Based Cognition: A Hybrid Approach. PhD dissertation, The University of Memphis.
 
-Leite, I., Martinho, C., & Paiva, A. (2013). Social Robots for Long-Term Interaction: A Survey. International Journal of Social Robotics, 5(2), 291-308. https://doi.org/10.1007/s12369-013-0178-y
-
 McCall, R. J., Franklin, S., Faghihi, U., Snaider, J., & Dong, D. (2020). Artificial Motivation for Cognitive Software Agents. Journal of Artificial General Intelligence, 11(1), 38-69. https://doi.org/10.2478/jagi-2020-0002
 
 National Institutes of Health (2018). The Power of Pets. NIH News in Health. https://newsinhealth.nih.gov/2018/02/power-pets
@@ -27,3 +25,5 @@ Office of the U.S. Surgeon General (2023). Our Epidemic of Loneliness and Isolat
 O'Haire, M. E., McKenzie, S. J., Beck, A. M., & Slaughter, V. (2015). Animals may act as social buffers: Skin conductance arousal in children with autism spectrum disorder in a social context. Developmental Psychobiology, 57(5), 584-595. https://doi.org/10.1002/dev.21310
 
 Zhang, Y., Zhao, D., Hancock, J. T., Kraut, R., & Yang, D. (2025). The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being. arXiv preprint arXiv:2506.12605.
+
+Zhao, Z., & McEwen, R. (2025). The robot that stayed: Understanding how children and families engage with a retired social robot. Frontiers in Robotics and AI, 12, 1628089. https://doi.org/10.3389/frobt.2025.1628089
